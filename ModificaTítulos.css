@@ -1,0 +1,12 @@
+/* 
+Este CSS modifica el tamaño de los títulos en obsidian, ya que los que vienen por defecto casi ni distinguen por tamaño por grado
+No es de mi autoría sino que lo saqué de https://www.reddit.com/r/ObsidianMD/comments/15tt0h2/how_do_i_modify_headline_size_in_themes/?tl=es-419, el usuario que lo posteó eliminó su cuenta
+Para activar esta modificación se debe agregar este archivo en la carpeta de CSS de la boveda (configuración>apariencia>fragmentos de CSS) y se debe activar)
+Si se quiere modificar los tamaños, se puede hacer cambiando los valores en px.
+*/
+.cm-header.cm-header-1 { font-size: 28px !important; }
+.cm-header.cm-header-2 { font-size: 22px !important; }
+.cm-header.cm-header-3 { font-size: 20px !important; }
+.cm-header.cm-header-4 { font-size: 18px !important; }
+.cm-header.cm-header-5 { font-size: 16px !important; }
+.cm-header.cm-header-6 { font-size: 14px !important; }
